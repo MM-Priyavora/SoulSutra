@@ -1897,11 +1897,6 @@ body img {
     font-weight: 500;
     color: rgba(255, 255, 255, 0.55);
   }
-  .hero-genre-tags .hero-genre-tag--active {
-    background: rgba(242, 215, 142, 0.08);
-    border-color: rgba(242, 215, 142, 0.4);
-    color: #f2d78e;
-  }
   .hero-buttons {
     display: flex;
     flex-direction: row !important;
