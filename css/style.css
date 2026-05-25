@@ -1007,6 +1007,7 @@ body img {
   color: #fff;
   padding-top: 80px;
   padding-bottom: 80px;
+  overflow: visible;
 }
 .contact-section .contact-header {
   text-align: center;
@@ -1029,6 +1030,35 @@ body img {
   display: flex;
   gap: 48px;
   align-items: flex-start;
+}
+.contact-section .contact-map-bottom {
+  margin-top: 50px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+.contact-section .contact-map-bottom iframe {
+  width: 100%;
+  height: 380px;
+  border: 0;
+  border-radius: 14px;
+  display: block;
+}
+.contact-section {
+  /* iPad / tablet */
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .contact-section .contact-map-bottom iframe {
+    height: 320px;
+  }
+}
+.contact-section {
+  /* mobile */
+}
+@media (max-width: 768px) {
+  .contact-section .contact-map-bottom iframe {
+    height: 250px;
+  }
 }
 .contact-section .contact-left {
   flex: 1;
