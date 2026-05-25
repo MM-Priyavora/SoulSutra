@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -93,7 +95,7 @@ body img {
 .nav-links a {
   color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 15px;
   font-weight: 500;
   letter-spacing: 0.3px;
@@ -348,7 +350,7 @@ body img {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 4px;
@@ -367,7 +369,7 @@ body img {
 }
 
 .hero-tagline {
-  font-family: "Martel", serif;
+  font-family: "Lora", serif;
   font-size: 64px;
   font-weight: 800;
   color: #fff;
@@ -393,7 +395,7 @@ body img {
 
 .hero-description {
   max-width: 460px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.75;
@@ -419,7 +421,7 @@ body img {
   border: 2px solid #f2d78e;
   border-radius: 8px;
   cursor: pointer;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -445,7 +447,7 @@ body img {
   border: 2px solid rgba(242, 215, 142, 0.5);
   border-radius: 8px;
   cursor: pointer;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -557,7 +559,7 @@ body img {
   left: 12px;
   background: #f2d78e;
   color: #000;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.5px;
@@ -576,7 +578,7 @@ body img {
   right: 0;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
   padding: 30px 12px 12px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
@@ -595,7 +597,7 @@ body img {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 12px;
   font-weight: 600;
   color: #f2d78e;
@@ -622,7 +624,7 @@ body img {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 6px;
   padding: 5px 12px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.7);
@@ -654,7 +656,7 @@ body img {
   margin-bottom: 32px;
 }
 .movies-header h2 {
-  font-family: "Martel", serif;
+  font-family: "Lora", serif;
   font-size: 28px;
   font-weight: 700;
   color: #fff;
@@ -663,7 +665,7 @@ body img {
 
 .view-all {
   position: relative;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   font-weight: 600;
   color: #f2d78e;
@@ -754,7 +756,7 @@ body img {
   background-color: rgba(0, 0, 0, 0.7);
   backdrop-filter: blur(4px);
   border-radius: 20px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   font-weight: 500;
   color: #fff;
@@ -771,7 +773,7 @@ body img {
   gap: 8px;
 }
 .title-row h3 {
-  font-family: "Lato", sans-serif;
+  font-family: "Lora", serif;
   font-size: 13px;
   font-weight: 600;
   color: #fff;
@@ -785,7 +787,7 @@ body img {
   border-radius: 5px;
   background-color: #f2d78e;
   color: #000;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   font-weight: 700;
   flex-shrink: 0;
@@ -793,14 +795,14 @@ body img {
 
 .date {
   margin-top: 4px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   color: #777;
 }
 
 .desc {
   margin-top: 6px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 11px;
   line-height: 1.55;
   color: #bbb;
@@ -842,7 +844,7 @@ body img {
   color: #f2d78e;
   font-size: 12px;
   font-weight: 700;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
@@ -851,7 +853,7 @@ body img {
   font-size: 28px;
   font-weight: 700;
   color: #fff;
-  font-family: "Martel", sans-serif;
+  font-family: "Lora", serif;
   line-height: 1.2;
 }
 .about-left .about-line {
@@ -869,7 +871,7 @@ body img {
   font-size: 14px;
   line-height: 1.75;
   color: #bbb;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .about-left .about-stats {
   display: flex;
@@ -900,14 +902,14 @@ body img {
 .about-left .about-stats .stat-card h3 {
   font-size: 22px;
   font-weight: 700;
-  font-family: "Lato", sans-serif;
+  font-family: "Lora", serif;
   line-height: 1;
 }
 .about-left .about-stats .stat-card p {
   margin-top: 4px;
   font-size: 15px;
   color: #999;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   line-height: 1.4;
 }
 
@@ -935,7 +937,7 @@ body img {
   font-weight: 700;
   line-height: 1.2;
   margin-bottom: 8px;
-  font-family: "Martel", sans-serif;
+  font-family: "Lora", serif;
 }
 .team-section .team-header p {
   max-width: 720px;
@@ -943,7 +945,7 @@ body img {
   font-size: 14px;
   line-height: 1.65;
   color: #aaa;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .team-section .team-cards {
   display: grid;
@@ -984,7 +986,7 @@ body img {
 }
 .team-section .team-card .team-overlay span {
   font-size: 10px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -994,7 +996,7 @@ body img {
 }
 .team-section .team-card .team-overlay h3 {
   font-size: 13px;
-  font-family: "Lato", sans-serif;
+  font-family: "Lora", serif;
   font-weight: 700;
   line-height: 1;
   color: #ffffff;
@@ -1017,14 +1019,14 @@ body img {
   font-weight: 700;
   line-height: 1.2;
   margin-bottom: 6px;
-  font-family: "Martel", sans-serif;
+  font-family: "Lora", serif;
 }
 .contact-section .contact-header p {
   margin: 0 auto 44px;
   font-size: 14px;
   line-height: 1.55;
   color: #aaa;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .contact-section .contact-container {
   display: flex;
@@ -1111,7 +1113,7 @@ body img {
   gap: 5px;
 }
 .contact-section .contact-card .contact-card-text .contact-card-label {
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -1120,7 +1122,7 @@ body img {
 }
 .contact-section .contact-card .contact-card-text p {
   margin: 0;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-size: 13px;
   line-height: 1.55;
   color: #ccc;
@@ -1128,7 +1130,7 @@ body img {
 .contact-section .contact-right {
   flex: 1;
   min-width: 0;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .contact-section .contact-right form {
   display: flex;
@@ -1146,7 +1148,7 @@ body img {
   letter-spacing: 1px;
   text-transform: uppercase;
   color: #fff;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .contact-section .contact-right input, .contact-section .contact-right textarea {
   width: 100%;
@@ -1156,7 +1158,7 @@ body img {
   border-radius: 8px;
   color: #fff;
   font-size: 13px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   transition: border-color 0.3s;
   outline: none;
 }
@@ -1174,7 +1176,7 @@ body img {
   margin-top: 3px;
   color: #e05555;
   font-size: 12px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 .contact-section .contact-right button[type=submit] {
   margin-top: 4px;
@@ -1186,7 +1188,7 @@ body img {
   font-weight: 700;
   font-size: 13px;
   cursor: pointer;
-  font-family: "Martel", sans-serif;
+  font-family: "Lora", serif;
   letter-spacing: 0.5px;
   transition: background 0.3s, transform 0.2s;
 }
@@ -1200,7 +1202,7 @@ body img {
   color: #fff;
   padding-top: 70px;
   padding-bottom: 40px;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
   border-top: 1px solid #2a2a2a;
 }
 .footer .footer-container {
@@ -1318,7 +1320,7 @@ body img {
 .footer .footer-bottom p {
   font-size: 12px;
   color: #888;
-  font-family: "Lato", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 @media (max-width: 1024px) {
@@ -1419,7 +1421,7 @@ body img {
   }
   .view-all-mobile {
     display: block;
-    font-family: "Lato", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 13px;
     font-weight: 600;
     color: #f2d78e;
@@ -1883,7 +1885,7 @@ body img {
     background: rgba(242, 215, 142, 0.18);
   }
   .hero-film-reel .reel-text {
-    font-family: "Lato", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -1922,7 +1924,7 @@ body img {
     padding: 7px 16px;
     border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 20px;
-    font-family: "Lato", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 12px;
     font-weight: 500;
     color: rgba(255, 255, 255, 0.55);
@@ -1960,7 +1962,7 @@ body img {
     animation: filmScroll 18s linear infinite;
   }
   .hero-marquee .hero-marquee-item {
-    font-family: "Lato", sans-serif;
+    font-family: "Poppins", sans-serif;
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 2px;
